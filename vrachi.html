@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Врачи стоматологической клиники «Диадент» в Барнауле. Опытные стоматологи-терапевты, хирурги, ортодонты и имплантологи.">
+    <title>Наши врачи – Стоматологическая клиника Диадент</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <span class="logo-text">Диа<span>дент</span></span>
+                </a>
+                
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="uslugi.html" class="nav-link">Услуги</a>
+                    <a href="ceny.html" class="nav-link">Цены</a>
+                    <a href="vrachi.html" class="nav-link active">Врачи</a>
+                    <a href="otzyvy.html" class="nav-link">Отзывы</a>
+                    <a href="kontakty.html" class="nav-link">Контакты</a>
+                    <a href="licenzii.html" class="nav-link">Лицензии</a>
+                </nav>
+                
+                <div class="header-contacts">
+                    <a href="tel:+73852560350" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (3852) 56-03-50</span>
+                    </a>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a>
+                <span>/</span>
+                <span>Наши врачи</span>
+            </div>
+            <h1>Наши врачи</h1>
+            <p>Профессионалы с высокой квалификацией и многолетним опытом</p>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-subtitle fade-in-up" style="margin-bottom: 50px;">
+                В стоматологической клинике «Диадент» работают профессионалы с высокой квалификацией. Наши врачи регулярно проходят обучение и повышают свои навыки, что позволяет всегда оставаться в курсе последних достижений стоматологии.
+            </div>
+            
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Иванов Иван Иванович">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Иванов Иван Иванович</h3>
+                        <p class="doctor-specialty">Главный врач, стоматолог-терапевт</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 15 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: терапевтическая стоматология, эндодонтия</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 2 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Петрова Мария Сергеевна">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Петрова Мария Сергеевна</h3>
+                        <p class="doctor-specialty">Стоматолог-терапевт, детский стоматолог</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 10 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: детская стоматология, профилактика</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 3 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Сидоров Алексей Владимирович">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Сидоров Алексей Владимирович</h3>
+                        <p class="doctor-specialty">Стоматолог-хирург, имплантолог</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 12 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: хирургическая стоматология, имплантация</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 4 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Козлова Елена Дмитриевна">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Козлова Елена Дмитриевна</h3>
+                        <p class="doctor-specialty">Ортодонт</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 8 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: ортодонтия, исправление прикуса</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 5 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Николаев Дмитрий Андреевич">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Николаев Дмитрий Андреевич</h3>
+                        <p class="doctor-specialty">Стоматолог-ортопед</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 14 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: протезирование, микропротезирование</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 6 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Васильева Анна Павловна">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Васильева Анна Павловна</h3>
+                        <p class="doctor-specialty">Стоматолог-гигиенист</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 6 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: профессиональная гигиена, отбеливание</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 7 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Морозов Сергей Николаевич">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Морозов Сергей Николаевич</h3>
+                        <p class="doctor-specialty">Стоматолог-хирург, пародонтолог</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 11 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: пародонтология, лечение десен</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Doctor 8 -->
+                <div class="doctor-card fade-in-up">
+                    <div class="doctor-image">
+                        <!-- Заменить на реальное фото -->
+                        <img src="https://placehold.co/400x400?text=Фото+врача" alt="Павлова Ольга Викторовна">
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Павлова Ольга Викторовна</h3>
+                        <p class="doctor-specialty">Стоматолог-терапевт, эндодонтист</p>
+                        <div class="doctor-experience">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Стаж 9 лет</span>
+                        </div>
+                        <div class="doctor-experience" style="margin-top: 8px;">
+                            <i class="fas fa-certificate"></i>
+                            <span>Специализация: эндодонтия, лечение корневых каналов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Почему наши врачи — лучшие</h2>
+            <p class="section-subtitle fade-in-up">Мы гордимся нашей командой профессионалов</p>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="feature-title">Постоянное обучение</h3>
+                    <p class="feature-text">Наши врачи регулярно проходят обучение и повышают квалификацию, посещая конференции и семинары.</p>
+                </div>
+                
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="feature-title">Сертифицированные специалисты</h3>
+                    <p class="feature-text">Все врачи имеют необходимые сертификаты и лицензии для оказания стоматологических услуг.</p>
+                </div>
+                
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Индивидуальный подход</h3>
+                    <p class="feature-text">Каждый пациент получает персональный план лечения с учетом всех особенностей.</p>
+                </div>
+                
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Командная работа</h3>
+                    <p class="feature-text">Наши врачи работают в команде для достижения наилучших результатов лечения.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: white;">
+        <div class="container">
+            <div class="text-center fade-in-up">
+                <h2 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 20px;">Запишитесь на прием к нашим специалистам</h2>
+                <p style="font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto 30px;">Доверьте свою улыбку профессионалам. Свяжитесь с нами для записи на консультацию.</p>
+                <a href="kontakty.html" class="btn btn-white" style="font-size: 1.1rem; padding: 16px 40px;">
+                    <i class="fas fa-calendar-check"></i>
+                    Записаться на прием
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="footer-logo-text">Диадент</span>
+                    </a>
+                    <p>Многопрофильная стоматологическая клиника в Барнауле. Широкий спектр стоматологических услуг для всей семьи.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4 class="footer-title">Навигация</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Главная</a>
+                        <a href="uslugi.html">Услуги</a>
+                        <a href="ceny.html">Цены</a>
+                        <a href="vrachi.html">Врачи</a>
+                        <a href="otzyvy.html">Отзывы</a>
+                    </div>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4 class="footer-title">Информация</h4>
+                    <div class="footer-links">
+                        <a href="kontakty.html">Контакты</a>
+                        <a href="licenzii.html">Лицензии</a>
+                        <a href="politika.html">Политика конфиденциальности</a>
+                    </div>
+                </div>
+                
+                <div class="footer-contact-info">
+                    <h4 class="footer-title">Контакты</h4>
+                    <div class="footer-contacts">
+                        <div class="footer-contact">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+73852560350">+7 (3852) 56-03-50</a>
+                        </div>
+                        <div class="footer-contact">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>г. Барнаул, ул. Малахова, д. 164</span>
+                        </div>
+                        <div class="footer-contact">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:diadent_barnaul@mail.ru">diadent_barnaul@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025-2026 ООО «Диадент». Все права защищены.</p>
+                <p class="footer-legal">ИНН 2222837139 / КПП 222201001 / ОГРН 1152223009267</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const nav = document.getElementById('nav');
+        
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+            });
+        });
+        
+        // Header scroll effect
+        const header = document.getElementById('header');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
